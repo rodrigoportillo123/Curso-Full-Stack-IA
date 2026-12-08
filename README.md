@@ -1,6 +1,7 @@
-#Lista de tareas
-Modulo de aprendizaje
-##Requisitos
--Node.js 18 superior
+# Lista de tareas
+Archivos de aprendizaje para ser un full stack
+## Requisitos
+- Node.js 18 superior
 
-##instalacion
+## Instalación
+-ninguno por el momento
