@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi perfil</title>
+</head>
+<body>
+
+    <!-- ===================== CABECERA + MENÚ ===================== -->
+    <header class="cabecera">
+        <h1 class="titulo">Mi portafolio</h1>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#tecnologias">Tecnologías</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== CONTENIDO PRINCIPAL ===================== -->
+    <main class="contenido">
+
+        <!-- Sección: Sobre mí -->
+        <section id="sobre-mi" class="sobre-mi">
+            <h2>Sobre mí</h2>
+            <p>Desarrollador full stack de El Salvador. Construyo productos completos, desde la idea hasta producción, y me estoy especializando en integrar IA en aplicaciones reales.</p>
+        </section>
+
+        <!-- Sección: Proyectos -->
+        <section id="proyectos" class="proyectos">
+            <h2>Proyectos</h2>
+
+            <article class="proyecto">
+                <h3 class="nombre">App de tareas</h3>
+                <p class="descripcion">Una app hecha con JavaScript.</p>
+            </article>
+        </section>
+
+        <!-- Sección: Servicios y precios -->
+        <section id="servicios" class="servicios">
+            <h2>Servicios y precios</h2>
+
+            <ul class="lista-servicios">
+                <li>Venta de páginas web dinámicas: <strong>$50</strong> por página (precio regular).</li>
+            </ul>
+        </section>
+
+        <!-- Sección: Tecnologías -->
+        <section id="tecnologias" class="tecnologias">
+            <h2>Tecnologías</h2>
+
+            <dl class="glosario">
+                <dt>HTML</dt>
+                <dd>Lenguaje de marcado para estructurar páginas web.</dd>
+            </dl>
+
+            <figure class="logo-tecnologia">
+                <img src="./img/html.png" alt="Logo de HTML5">
+                <figcaption>HTML, lenguaje de marcado</figcaption>
+            </figure>
+        </section>
+
+        <!-- Sección: Contacto -->
+        <section id="contacto" class="contacto">
+            <h2>Contacto</h2>
+
+            <form class="formulario">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <p>También puedes escribirme a
+                <a href="mailto:correo@ejemplo.com">correo@ejemplo.com</a>
+            </p>
+        </section>
+
+    </main>
+
+    <!-- ===================== PIE DE PÁGINA ===================== -->
+    <footer class="pie">
+        <p>&copy; 2026 Mi portafolio. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
