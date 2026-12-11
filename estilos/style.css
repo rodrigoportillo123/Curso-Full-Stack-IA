@@ -7,3 +7,24 @@
 .descripcion {
     color: #695c5c;
 }
+
+
+.menu .option a{
+    color: white;
+    text-decoration: none;
+}
+
+.option{
+    display: flex;
+    justify-content: space-between;
+    
+    background-color: rgb(121, 115, 115);
+   
+    
+}
+.menu .option img{
+    width: 50px;
+    height: auto;
+    display: block;
+    
+}
